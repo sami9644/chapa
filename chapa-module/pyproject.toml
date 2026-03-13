@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chapa_utils"
+version = "0.1.0"
+description = "A simple Python wrapper for Chapa's API"
+dependencies = [
+    "requests",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
